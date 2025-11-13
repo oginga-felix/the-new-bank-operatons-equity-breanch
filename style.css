@@ -1,0 +1,70 @@
+
+      /* A few basic styles to make the page look good without an external CSS file */
+      :root {
+        --primary-color: #0f172a; /* Slate 900 */
+        --secondary-color: #1e293b; /* Slate 800 */
+        --accent-color: #00e0ff;
+      }
+      body {
+        background-color: var(--primary-color);
+        color: #e5e7eb; /* Gray 200 */
+      }
+      .gradient-text {
+        background: linear-gradient(90deg, var(--accent-color), #ff00c8);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .feature-card {
+        background-color: var(--primary-color);
+        border: 1px solid rgba(0, 224, 255, 0.2);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .feature-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 25px -5px rgba(0, 224, 255, 0.1),
+          0 10px 10px -5px rgba(0, 224, 255, 0.04);
+      }
+      .cta-button {
+        background: linear-gradient(90deg, var(--accent-color), #f703c6);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .cta-button:hover {
+          
+        transform: scale(1.05);
+        box-shadow: 0 10px 20px rgba(6, 247, 58, 0.2);
+      }
+    .space-y-2{
+        color: #ff00c8;
+    }
+    h5{
+        color: orangered;
+        font-size: large;
+    }
+    li{
+        color: aqua;
+    }
+    a{
+        color: chartreuse;
+    }
+    span{
+        color: rgb(248, 241, 246);
+       font-weight: bolder;
+    }
+    .footer{
+        background-color: #ff00c8;
+        color: greenyellow;
+        font-weight: bolder;
+        font-style: oblique;
+    }
+
+    p{
+        color: rgb(200, 255, 47); 
+    }
+
+    #lang-switcher{
+        background-color: rgb(248, 8, 8);
+        color: chartreuse;
+        border-radius: 20px;
+        width: 90px;
+        height: 35px;
+    }

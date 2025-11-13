@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equity Bank Contact Channels</title>
+  <style>
+    button {
+      background-color: yellow;
+      border-radius: 20px;
+      width: 120px;
+      height: 40px;
+      margin: 20px;
+      font-weight: bold;
+    }
+    body {
+      background-color: pink;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    .contact-section {
+      margin-bottom: 25px;
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 5px;
+    }
+    h2 {
+      color: #004d99;
+      border-bottom: 2px solid #f2f2f2;
+      padding-bottom: 5px;
+    }
+    .detail {
+      margin-bottom: 10px;
+    }
+    .detail strong {
+      display: inline-block;
+      width: 180px;
+    }
+    .whatsapp-link, .facebook-link {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .whatsapp-link:hover, .facebook-link:hover {
+      text-decoration: underline;
+    }
+    #languageMessage {
+      background-color: #fff3cd;
+      border: 1px solid #ffeeba;
+      padding: 10px;
+      border-radius: 5px;
+      margin: 10px 0;
+      display: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <a href="index.html"><button>Back</button></a>
+  <button id="toggleLang">🌐 Switch to Kiswahili</button>
+
+  <div id="languageMessage"></div>
+
+  <h1 id="title">Equity Bank Official Contact Channels</h1>
+  <p id="intro">This information is gathered from Equity Bank's official website for various contact channels.</p>
+
+  <div class="contact-section">
+    <h2 id="phoneTitle">📞 Phone & Email</h2>
+    <div class="detail"><strong id="hotlineLabel">Hotline / Contact Centre:</strong> <a href="tel:+254763000000">+254 763 000 000</a> (24/7)</div>
+    <div class="detail"><strong id="tollfreeLabel">Toll-Free Number:</strong> <a href="tel:0800211178">0800 211 178</a> (Within Kenya)</div>
+    <div class="detail"><strong id="emailLabel">General Email:</strong> <a href="mailto:info@equitybank.co.ke">info@equitybank.co.ke</a></div>
+  </div>
+
+  <div class="contact-section">
+    <h2 id="evaTitle">📲 Digital Banking (EVA)</h2>
+    <p id="evaDesc">Equity Virtual Assistant (EVA) allows for banking services and support on these platforms:</p>
+    <div class="detail"><strong id="waLabel">WhatsApp Banking:</strong> <a class="whatsapp-link" href="https://wa.me/254763000000" target="_blank">+254 763 000 000</a></div>
+    <div class="detail"><strong id="fbLabel">Facebook Messenger:</strong> <a class="facebook-link" href="https://www.facebook.com/EquityEva/" target="_blank">EquityEva Chatbot</a></div>
+  </div>
+
+  <div class="contact-section">
+    <h2 id="socialTitle">🔗 Social Media & Official Website</h2>
+    <div class="detail"><strong id="webLabel">Official Website:</strong> <a href="https://equitygroupholdings.com/ke/" target="_blank">Equity Group Holdings (Kenya)</a></div>
+    <div class="detail"><strong id="pageLabel">Facebook Page:</strong> <a href="https://www.facebook.com/EquityBankKenya/" target="_blank">Equity Bank Kenya</a></div>
+    <div class="detail"><strong id="ytLabel">YouTube Account:</strong> <a href="https://www.youtube.com/@EquityBankKenya" target="_blank">Equity Bank Kenya - YouTube</a></div>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById('toggleLang');
+    const langMessage = document.getElementById('languageMessage');
+    let isEnglish = true;
+
+    toggleBtn.addEventListener('click', () => {
+      if (isEnglish) {
+        // Switch to Kiswahili
+        document.documentElement.lang = "sw";
+        document.getElementById('title').innerText = "Njia Rasmi za Mawasiliano za Benki ya Equity";
+        document.getElementById('intro').innerText = "Taarifa hii imekusanywa kutoka tovuti rasmi ya Benki ya Equity kwa njia mbalimbali za mawasiliano.";
+        document.getElementById('phoneTitle').innerText = "📞 Simu & Baruapepe";
+        document.getElementById('hotlineLabel').innerText = "Nambari ya Simu / Kituo cha Huduma:";
+        document.getElementById('tollfreeLabel').innerText = "Nambari Isiyolipiwa:";
+        document.getElementById('emailLabel').innerText = "Baruapepe ya Kawaida:";
+        document.getElementById('evaTitle').innerText = "📲 Huduma za Kidijitali (EVA)";
+        document.getElementById('evaDesc').innerText = "Msaidizi wa Kidijitali wa Equity (EVA) hutoa huduma za benki kupitia majukwaa yafuatayo:";
+        document.getElementById('waLabel').innerText = "Benki kupitia WhatsApp:";
+        document.getElementById('fbLabel').innerText = "Huduma ya Ujumbe wa Facebook:";
+        document.getElementById('socialTitle').innerText = "🔗 Mitandao ya Kijamii & Tovuti Rasmi";
+        document.getElementById('webLabel').innerText = "Tovuti Rasmi:";
+        document.getElementById('pageLabel').innerText = "Ukurasa wa Facebook:";
+        document.getElementById('ytLabel').innerText = "Akaunti ya YouTube:";
+
+        toggleBtn.innerText = "🌐 Switch to English";
+        langMessage.innerText = "✅ Umebadilisha lugha kuwa Kiswahili!";
+      } else {
+        // Switch to English
+        document.documentElement.lang = "en";
+        document.getElementById('title').innerText = "Equity Bank Official Contact Channels";
+        document.getElementById('intro').innerText = "This information is gathered from Equity Bank's official website for various contact channels.";
+        document.getElementById('phoneTitle').innerText = "📞 Phone & Email";
+        document.getElementById('hotlineLabel').innerText = "Hotline / Contact Centre:";
+        document.getElementById('tollfreeLabel').innerText = "Toll-Free Number:";
+        document.getElementById('emailLabel').innerText = "General Email:";
+        document.getElementById('evaTitle').innerText = "📲 Digital Banking (EVA)";
+        document.getElementById('evaDesc').innerText = "Equity Virtual Assistant (EVA) allows for banking services and support on these platforms:";
+        document.getElementById('waLabel').innerText = "WhatsApp Banking:";
+        document.getElementById('fbLabel').innerText = "Facebook Messenger:";
+        document.getElementById('socialTitle').innerText = "🔗 Social Media & Official Website";
+        document.getElementById('webLabel').innerText = "Official Website:";
+        document.getElementById('pageLabel').innerText = "Facebook Page:";
+        document.getElementById('ytLabel').innerText = "YouTube Account:";
+
+        toggleBtn.innerText = "🌐 Switch to Kiswahili";
+        langMessage.innerText = "✅ You have switched to English!";
+      }
+
+      // Show and fade message
+      langMessage.style.display = "block";
+      setTimeout(() => {
+        langMessage.style.display = "none";
+      }, 2500);
+
+      isEnglish = !isEnglish;
+    });
+  </script>
+</body>
+</html>

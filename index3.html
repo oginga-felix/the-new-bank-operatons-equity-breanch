@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Equity Bank Contact Channels</title>
+    <style>
+      .button-row {
+        display: flex; /* aligns buttons horizontally */
+        justify-content: space-between; /* spaces them apart left/right */
+        align-items: center; /* centers vertically */
+        width: 100%; /* full width of the page */
+        margin-bottom: 20px; /* space below buttons */
+      }
+
+      .button-row button {
+        background-color: orange;
+        border-radius: 20px;
+        width: 160px;
+        height: 40px;
+        font-weight: bold;
+        cursor: pointer;
+        border: none;
+      }
+
+      /* Optional: remove link underline */
+      .button-row a {
+        text-decoration: none;
+      }
+
+      body {
+        background-color: pink;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        padding: 20px;
+      }
+      .contact-section {
+        margin-bottom: 25px;
+        border: 1px solid #ccc;
+        padding: 15px;
+        border-radius: 5px;
+        background-color: #fff;
+      }
+      h2 {
+        color: #004d99;
+        border-bottom: 2px solid #f2f2f2;
+        padding-bottom: 5px;
+      }
+      .detail {
+        margin-bottom: 10px;
+      }
+      .detail strong {
+        display: inline-block;
+        width: 180px;
+      }
+      .whatsapp-link,
+      .facebook-link {
+        color: #4caf50;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .whatsapp-link:hover,
+      .facebook-link:hover {
+        text-decoration: underline;
+      }
+      #languageMessage {
+        background-color: #fff3cd;
+        border: 1px solid #ffeeba;
+        padding: 10px;
+        border-radius: 5px;
+        margin: 10px 0;
+        display: none;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="button-row">
+      <a href="index.html"><button id="backBtn">Back</button></a>
+      <button id="toggleLang">🌐 Switch to Kiswahili</button>
+    </div>
+
+    <div id="languageMessage"></div>
+
+    <h1 id="title">Equity Bank Official Contact Channels</h1>
+    <p id="intro">
+      This information is gathered from Equity Bank's official website for
+      various contact channels.
+    </p>
+
+    <div class="contact-section">
+      <h2 id="phoneTitle">📞 Phone & Email</h2>
+      <div class="detail">
+        <strong id="hotlineLabel">Hotline / Contact Centre:</strong>
+        <a href="tel:+254763000000">+254 763 000 000</a> (24/7)
+      </div>
+      <div class="detail">
+        <strong id="tollfreeLabel">Toll-Free Number:</strong>
+        <a href="tel:0800211178">0800 211 178</a> (Within Kenya)
+      </div>
+      <div class="detail">
+        <strong id="emailLabel">General Email:</strong>
+        <a href="mailto:info@equitybank.co.ke">info@equitybank.co.ke</a>
+      </div>
+    </div>
+
+    <div class="contact-section">
+      <h2 id="evaTitle">📲 Digital Banking (EVA)</h2>
+      <p id="evaDesc">
+        Equity Virtual Assistant (EVA) allows for banking services and support
+        on these platforms:
+      </p>
+      <div class="detail">
+        <strong id="waLabel">WhatsApp Banking:</strong>
+        <a
+          class="whatsapp-link"
+          href="https://wa.me/254763000000"
+          target="_blank"
+          >+254 763 000 000</a
+        >
+      </div>
+    </div>
+
+    <script>
+      const texts = {
+        en: {
+          backBtn: 'Back',
+          toggle: '🌐 Switch to Kiswahili',
+          message: 'You are now viewing the page in English.',
+          title: 'Equity Bank Official Contact Channels',
+          intro:
+            "This information is gathered from Equity Bank's official website for various contact channels.",
+          phoneTitle: '📞 Phone & Email',
+          hotlineLabel: 'Hotline / Contact Centre:',
+          tollfreeLabel: 'Toll-Free Number:',
+          emailLabel: 'General Email:',
+          evaTitle: '📲 Digital Banking (EVA)',
+          evaDesc:
+            'Equity Virtual Assistant (EVA) allows for banking services and support on these platforms:',
+          waLabel: 'WhatsApp Banking:',
+        },
+        sw: {
+          backBtn: 'Rudi Nyuma',
+          toggle: '🌐 Badilisha kwa Kiingereza',
+          message: 'Unaangalia ukurasa kwa Kiswahili.',
+          title: 'Njia Rasmi za Mawasiliano za Benki ya Equity',
+          intro:
+            'Taarifa hizi zimetolewa kutoka tovuti rasmi ya Benki ya Equity kuhusu njia mbalimbali za mawasiliano.',
+          phoneTitle: '📞 Simu na Baruapepe',
+          hotlineLabel: 'Simu ya Dharura / Kituo cha Mawasiliano:',
+          tollfreeLabel: 'Nambari ya Bure Kupiga:',
+          emailLabel: 'Baruapepe ya Kawaida:',
+          evaTitle: '📲 Huduma za Kidijitali (EVA)',
+          evaDesc:
+            'Msaidizi wa Kivirtuali wa Equity (EVA) hutoa huduma za kibenki na msaada kupitia majukwaa haya:',
+          waLabel: 'Huduma za WhatsApp:',
+        },
+      };
+
+      let currentLang = 'en';
+
+      document.getElementById('toggleLang').addEventListener('click', () => {
+        currentLang = currentLang === 'en' ? 'sw' : 'en';
+        const lang = texts[currentLang];
+        document.getElementById('backBtn').textContent = lang.backBtn;
+        document.getElementById('toggleLang').textContent = lang.toggle;
+        document.getElementById('languageMessage').textContent = lang.message;
+        document.getElementById('languageMessage').style.display = 'block';
+        document.getElementById('title').textContent = lang.title;
+        document.getElementById('intro').textContent = lang.intro;
+        document.getElementById('phoneTitle').textContent = lang.phoneTitle;
+        document.getElementById('hotlineLabel').textContent = lang.hotlineLabel;
+        document.getElementById('tollfreeLabel').textContent =
+          lang.tollfreeLabel;
+        document.getElementById('emailLabel').textContent = lang.emailLabel;
+        document.getElementById('evaTitle').textContent = lang.evaTitle;
+        document.getElementById('evaDesc').textContent = lang.evaDesc;
+        document.getElementById('waLabel').textContent = lang.waLabel;
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title
+      data-lang-en="QuantumSecure Bank - QSP 7.0"
+      data-lang-sw="Benki ya QuantumSecure - QSP 7.0"
+      data-lang-sw-alt="QuantumSecure Bank - Itifaki ya QSP 7.0"
+    >
+      QuantumSecure Bank - QSP 7.0
+    </title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- This section is just for demonstration of the language switcher -->
+    <div class="container mx-auto px-6 pt-4">
+      <div class="flex items-center space-x-4 mb-8">
+        <button
+          id="lang-switcher"
+          class="bg-gray-700 text-xs py-1 px-3 rounded-full font-semibold hover:bg-gray-600 transition duration-300"
+          onclick="switchLanguage()"
+        >
+          EN / SW 
+        </button>
+      </div>
+      <h1
+        class="text-3xl font-bold mb-4"
+        data-lang-en="Official Welcoming Message to our bank operations"
+        data-lang-sw="Ujumbe Rasmi wa Kukaribisha kwa Uendeshaji wa Benki Yetu"
+        data-lang-sw-alt="Salamu Rasmi za Kukaribisha"
+      >
+        Official Welcoming Message to our bank operations
+        
+      </h1>
+     
+      
+    </div>
+    <!-- End of demonstration section -->
+
+    <header class="bg-secondary-color sticky top-0 z-50 shadow-lg mt-8">
+      <nav
+        class="quantum"
+      >
+        <div
+          class="text-2xl font-bold gradient-text"
+          data-lang-en="QuantumSecure"
+          data-lang-sw="QuantumSalama"
+          data-lang-sw-alt="UlinziQuantum"
+        >
+          QuantumSecure
+        </div>
+
+        <div class="home"><br><br>
+          <a
+            href="https://equitygroupholdings.com/ke/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:text-accent-color transition duration-300"
+            data-lang-en="Home"
+            data-lang-sw="Nyumbani"
+            data-lang-sw-alt="Mwanzo"
+            >Home</a
+          ><br>
+          
+          <a
+            href="#trust"
+            class="hover:text-accent-color transition duration-300"
+            data-lang-en="Security"
+            data-lang-sw="Usalama"
+            data-lang-sw-alt="Ulinzi"
+            >Security</a
+          ><br>
+          <a
+            href="index3.html"
+            class="hover:text-accent-color transition duration-300"
+            data-lang-en="Contact Us"
+            data-lang-sw="Wasiliana Nasi"
+            data-lang-sw-alt="Ongea Nasi"
+            >Contact Us</a
+          ><br>
+
+          <!-- Language Links from original code -->
+          <a
+            href="pge3.html"
+            class="hover:text-accent-color transition duration-300"
+            data-lang-en="EN / ES"
+            data-lang-sw="EN / ES"
+            data-lang-sw-alt="EN / ES"
+            >EN / ES</a
+          >
+          <br>
+          <!-- Login link from original code -->
+          <a
+            href="page2.html"
+            class="bg-accent-color text-primary-color font-bold py-2 px-5 rounded-lg text-sm"
+            data-lang-en="Login"
+            data-lang-sw="Ingia"
+            data-lang-sw-alt="Fungua Akaunti"
+            >Login</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Hero Section -->
+      <section
+        id="hero"
+        class="relative overflow-hidden pt-20 pb-24 lg:pt-32 lg:pb-40 text-center"
+      >
+        <div class="absolute inset-0 opacity-10">
+          <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern
+                id="grid"
+                width="80"
+                height="80"
+                patternUnits="userSpaceOnUse"
+              >
+                <path
+                  d="M 80 0 L 0 0 0 80"
+                  fill="none"
+                  stroke="#00e0ff"
+                  stroke-width="0.5"
+                  opacity="0.1"
+                />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+          </svg>
+        </div>
+
+        <div class="Future">
+          <h1
+            class="text-4xl sm:text-6xl lg:text-7xl font-extrabold mb-6 leading-tight"
+          >
+            <span
+              data-lang-en="The Future of Money is"
+              data-lang-sw="Mustakabali wa Pesa ni"
+              data-lang-sw-alt="Kesho ya Fedha ni"
+              >The Future of Money is</span
+            >
+            <span class="gradient-text">QuantumSecure.</span>
+          </h1>
+          <p
+            class="text-lg sm:text-xl lg:text-2xl mb-10 max-w-4xl mx-auto text-gray-400"
+            data-lang-en="Introducing the revolutionary QuantumSecure Protocol (QSP) 7.0: the new national standard for instant, unbreachable, and intelligent financial transactions."
+            data-lang-sw="Tunakuletea Itifaki ya kimapinduzi ya QuantumSecure (QSP) 7.0: kiwango kipya cha kitaifa cha miamala ya kifedha ya papo hapo, isiyoweza kudukuliwa, na yenye akili."
+            data-lang-sw-alt="Tunatambulisha Itifaki mpya ya QuantumSecure (QSP) 7.0: kiwango cha taifa cha miamala ya haraka, salama na ya busara."
+          >
+            Introducing the revolutionary QuantumSecure Protocol (QSP) 7.0: the
+            new national standard for instant, unbreachable, and intelligent
+            financial transactions.
+          </p>
+          <a
+            href="#cta"
+            class="cta-button text-primary-color font-extrabold py-3.5 px-10 rounded-xl text-lg inline-flex items-center space-x-2"
+          >
+            <span
+              data-lang-en="Open Your Secure Account Today"
+              data-lang-sw="Fungua Akaunti Yako Salama Leo"
+              data-lang-sw-alt="Anza na Akaunti Salama Sasa"
+              >Open Your Secure Account Today</span
+            >
+            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Protocol Feature Pillars Section -->
+      <section id="features" class="py-20 lg:py-32 bg-secondary-color">
+        <div class="container mx-auto px-6">
+          <h2
+            class="text-3xl sm:text-4xl font-bold text-center mb-16"
+            data-lang-en="QSP 7.0: Three Pillars of Transaction Excellence"
+            data-lang-sw="QSP 7.0: Nguzo Tatu za Ubora wa Miamala"
+            data-lang-sw-alt="QSP 7.0: Misingi Mikuu Mitatu ya Miamala Bora"
+          >
+            QSP 7.0: Three Pillars of Transaction Excellence
+          </h2>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="feature-card p-8 rounded-xl shadow-2xl text-center">
+              <div class="flex justify-center mb-4">
+                <i data-lucide="zap" class="w-10 h-10 text-accent-color"></i>
+              </div>
+              <h3
+                class="text-2xl font-semibold mb-3"
+                data-lang-en="Unrivaled Speed"
+                data-lang-sw="Kasi Isiyo na Kifani"
+                data-lang-sw-alt="Mwendo wa Kipekee"
+              >
+                Unrivaled Speed
+              </h3>
+              <p
+                class="text-gray-400"
+                data-lang-en="Experience true Real-Time Payments (RTP). Funds are settled instantly, 24/7/365, across the nation. Say goodbye to pending and processing times."
+                data-lang-sw="Furahia Malipo ya Wakati Halisi (RTP). Pesa zinatumwa papo hapo, 24/7/365, kote nchini. Sahau kusubiri au kuchakatwa kwa malipo."
+                data-lang-sw-alt="Pata uzoefu wa Malipo ya Papo kwa Papo (RTP). Fedha hufika mara moja, saa 24/7, nchi nzima. Achana na nyakati za kusubiri."
+              >
+                Experience true Real-Time Payments (RTP). Funds are settled
+                instantly, 24/7/365, across the nation. Say goodbye to pending
+                and processing times.
+              </p>
+            </div>
+            <div class="feature-card p-8 rounded-xl shadow-2xl text-center">
+              <div class="flex justify-center mb-4">
+                <i
+                  data-lucide="lock-keyhole"
+                  class="w-10 h-10 text-accent-color"
+                ></i>
+              </div>
+              <h3
+                class="text-2xl font-semibold mb-3"
+                data-lang-en="Unbreachable Security"
+                data-lang-sw="Usalama Usiovunjika"
+                data-lang-sw-alt="Ulinzi wa Chuma"
+              >
+                Unbreachable Security
+              </h3>
+              <p
+                class="text-gray-400"
+                data-lang-en="Our patented multi-layer encryption and Biometric-MFA system makes every transaction virtually unhackable. Your data is protected by quantum-proof cryptography."
+                data-lang-sw="Usimbaji wetu wa tabaka nyingi na mfumo wa Biometric-MFA hufanya kila muamala kuwa karibu isiyowezekana kudukuliwa. Data yako inalindwa na kriptografia isiyoweza kuvunjwa na quantum."
+                data-lang-sw-alt="Mfumo wetu wa usimbaji wa ngazi nyingi na uthibitisho wa kibayometriki hufanya kila muamala kuwa salama kabisa. Taarifa zako zinalindwa na teknolojia ya hali ya juu."
+              >
+                Our patented multi-layer encryption and Biometric-MFA system
+                makes every transaction virtually unhackable. Your data is
+                protected by quantum-proof cryptography.
+              </p>
+            </div>
+            <div class="feature-card p-8 rounded-xl shadow-2xl text-center">
+              <div class="flex justify-center mb-4">
+                <i data-lucide="cpu" class="w-10 h-10 text-accent-color"></i>
+              </div>
+              <h3
+                class="text-2xl font-semibold mb-3"
+                data-lang-en="Predictive Intelligence"
+                data-lang-sw="Akili ya Utabiri"
+                data-lang-sw-alt="Upelelezi wa Kutabiri"
+              >
+                Predictive Intelligence
+              </h3>
+              <p
+                class="text-gray-400"
+                data-lang-en="AI-driven Transaction Monitoring analyzes millions of data points in real-time, detecting and blocking fraudulent activities *before* they can occur."
+                data-lang-sw="Ufuatiliaji wa Miamala unaoendeshwa na AI huchanganua mamilioni ya alama za data kwa wakati halisi, kugundua na kuzuia shughuli za ulaghai *kabla* hazijatokea."
+                data-lang-sw-alt="Ufuatiliaji wetu wa Akili Bandia huchambua data nyingi papo hapo, ukizuia udanganyifu kabla haujafanyika."
+              >
+                AI-driven Transaction Monitoring analyzes millions of data
+                points in real-time, detecting and blocking fraudulent
+                activities *before* they can occur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Deep Dive: How the Protocol Works -->
+      <section id="deep-dive" class="py-20 lg:py-32">
+        <div class="container mx-auto px-6">
+          <div class="max-w-4xl mx-auto text-center mb-16">
+            <p
+              class="text-accent-color uppercase text-sm font-bold mb-2"
+              data-lang-en="Protocol Breakdown"
+              data-lang-sw="Uchambuzi wa Itifaki"
+              data-lang-sw-alt="Maelezo ya Kanuni"
+            >
+              Protocol Breakdown
+            </p>
+            <h2
+              class="text-3xl sm:text-4xl font-bold"
+              data-lang-en="The Mechanics Behind the QSP 7.0"
+              data-lang-sw="Mbinu Zilizo Nyuma ya QSP 7.0"
+              data-lang-sw-alt="Jinsi QSP 7.0 Inavyofanya Kazi"
+            >
+              The Mechanics Behind the QSP 7.0
+            </h2>
+          </div>
+          <div class="space-y-12">
+            <div
+              class="lg:flex items-start lg:space-x-12 p-6 rounded-xl bg-secondary-color/50 border border-accent-color/20"
+            >
+              <div class="flex-shrink-0 mb-4 lg:mb-0">
+                <i
+                  data-lucide="database"
+                  class="w-10 h-10 text-accent-color p-2 rounded-full border border-accent-color"
+                ></i>
+              </div>
+              <div class="flex-1">
+                <h3
+                  class="text-2xl font-semibold mb-2"
+                  data-lang-en="1. Dynamic Tokenization Layer"
+                  data-lang-sw="1. Tabaka la Tokeni zenye Nguvu"
+                  data-lang-sw-alt="1. Mfumo wa Tokeni za Kubadilika"
+                >
+                  1. Dynamic Tokenization Layer
+                </h3>
+                <p
+                  class="text-gray-400"
+                  data-lang-en="We replace sensitive account numbers with temporary, single-use tokens during every transaction. This ensures that even if data is intercepted, no actual financial information is exposed. Ideal for secure cross-border payments and digital wallet integration."
+                  data-lang-sw="Tunabadilisha nambari za akaunti nyeti na tokeni za muda, za matumizi moja wakati wa kila muamala. Hii inahakikisha kwamba hata data ikinaswa, hakuna taarifa halisi ya kifedha inayofichuliwa. Inafaa kwa malipo salama ya kimataifa na ujumuishaji wa pochi za kidijitali."
+                  data-lang-sw-alt="Nambari za akaunti hubadilishwa na tokeni za matumizi moja tu. Hii hufanya data kuwa salama hata ikidakwa. Nzuri kwa malipo ya nje na pochi za kielektroniki."
+                >
+                  We replace sensitive account numbers with temporary,
+                  single-use tokens during every transaction. This ensures that
+                  even if data is intercepted, no actual financial information
+                  is exposed. Ideal for secure cross-border payments and digital
+                  wallet integration.
+                </p>
+              </div>
+            </div>
+            <div
+              class="lg:flex items-start lg:space-x-12 p-6 rounded-xl bg-secondary-color/50 border border-accent-color/20"
+            >
+              <div class="flex-shrink-0 mb-4 lg:mb-0">
+                <i
+                  data-lucide="fingerprint"
+                  class="w-10 h-10 text-accent-color p-2 rounded-full border border-accent-color"
+                ></i>
+              </div>
+              <div class="flex-1">
+                <h3
+                  class="text-2xl font-semibold mb-2"
+                  data-lang-en="2. Strong Customer Authentication (SCA)"
+                  data-lang-sw="2. Uthibitishaji Imara wa Mteja (SCA)"
+                  data-lang-sw-alt="2. Uthibitisho Madhubuti wa Wateja (SCA)"
+                >
+                  2. Strong Customer Authentication (SCA)
+                </h3>
+                <p
+                  class="text-gray-400"
+                  data-lang-en="All high-value or high-risk transactions require a confirmation using at least two independent factors: something you know (password), something you have (your device), and/or something you are (biometrics). Zero-Trust access model applied everywhere."
+                  data-lang-sw="Miamala yote ya thamani ya juu au hatari kubwa inahitaji uthibitisho kwa kutumia angalau mambo mawili huru: kitu unachojua (nenosiri), kitu ulicho nacho (kifaa chako), na/au kitu wewe ni (biometriki). Mfumo wa ufikiaji wa Zero-Trust unatumika kila mahali."
+                  data-lang-sw-alt="Miamala mikubwa inahitaji uthibitisho wa mambo mawili: kitu unachojua (nenosiri), unachomiliki (simu), au wewe mwenyewe (alama ya vidole). Usalama wa hali ya juu popote."
+                >
+                  All high-value or high-risk transactions require a
+                  confirmation using at least two independent factors: something
+                  you know (password), something you have (your device), and/or
+                  something you are (biometrics). Zero-Trust access model
+                  applied everywhere.
+                </p>
+              </div>
+            </div>
+            <div
+              class="lg:flex items-start lg:space-x-12 p-6 rounded-xl bg-secondary-color/50 border border-accent-color/20"
+            >
+              <div class="flex-shrink-0 mb-4 lg:mb-0">
+                <i
+                  data-lucide="shield-check"
+                  class="w-10 h-10 text-accent-color p-2 rounded-full border border-accent-color"
+                ></i>
+              </div>
+              <div class="flex-1">
+                <h3
+                  class="text-2xl font-semibold mb-2"
+                  data-lang-en="3. Real-Time Risk Scoring (AI)"
+                  data-lang-sw="3. Upimaji wa Hatari kwa Wakati Halisi (AI)"
+                  data-lang-sw-alt="3. Tathmini ya Hatari Papo Hapo (AI)"
+                >
+                  3. Real-Time Risk Scoring (AI)
+                </h3>
+                <p
+                  class="text-gray-400"
+                  data-lang-en="Before a transaction is final, our AI engine assigns a real-time risk score based on location, device ID, historical behavior, and global threat vectors. If the score exceeds the threshold, the transfer is paused and an immediate alert is sent to you via SMS/App Notification."
+                  data-lang-sw="Kabla ya muamala kukamilika, injini yetu ya AI inatoa alama ya hatari ya wakati halisi kulingana na eneo, kitambulisho cha kifaa, tabia ya kihistoria, na vitisho vya kimataifa. Ikiwa alama itazidi kiwango, uhamisho unasitishwa na arifa ya haraka inatumwa kwako kupitia SMS/Arifa ya Programu."
+                  data-lang-sw-alt="Kabla ya muamala, AI yetu hupima hatari kulingana na eneo, kifaa, na tabia. Ikiwa hatari ni kubwa, muamala husitishwa na unapokea taarifa mara moja kwa SMS au App."
+                >
+                  Before a transaction is final, our AI engine assigns a
+                  real-time risk score based on location, device ID, historical
+                  behavior, and global threat vectors. If the score exceeds the
+                  threshold, the transfer is paused and an immediate alert is
+                  sent to you via SMS/App Notification.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Trust and Compliance Section -->
+      <section id="trust" class="py-20 lg:py-32 bg-secondary-color">
+        <div class="container mx-auto px-6 text-center">
+          <h2
+            class="text-3xl sm:text-4xl font-bold mb-12"
+            data-lang-en="Security That Earns National Confidence"
+            data-lang-sw="Usalama Unaopata Kuaminiwa Kitaifa"
+            data-lang-sw-alt="Ulinzi Unaojenga Imani ya Taifa"
+          >
+            Security That Earns National Confidence
+          </h2>
+          <div class="grid md:grid-cols-4 gap-8">
+            <div class="p-6 rounded-xl bg-primary-color border border-gray-700">
+              <i
+                data-lucide="check-circle"
+                class="w-8 h-8 text-green-400 mb-3 mx-auto"
+              ></i>
+              <h4
+                class="font-semibold"
+                data-lang-en="Full Regulatory Compliance"
+                data-lang-sw="Uzingatiaji Kamili wa Kanuni"
+                data-lang-sw-alt="Kufuata Sheria Zote za Kifedha"
+              >
+                Full Regulatory Compliance
+              </h4>
+              <p
+                class="text-xs text-gray-500 mt-1"
+                data-lang-en="Adhering to all national and international financial standards."
+                data-lang-sw="Kuzingatia viwango vyote vya kifedha vya kitaifa na kimataifa."
+                data-lang-sw-alt="Tunafuata viwango vyote vya kifedha nchini na duniani."
+              >
+                Adhering to all national and international financial standards.
+              </p>
+            </div>
+            <div class="p-6 rounded-xl bg-primary-color border border-gray-700">
+              <i
+                data-lucide="code"
+                class="w-8 h-8 text-indigo-400 mb-3 mx-auto"
+              ></i>
+              <h4
+                class="font-semibold"
+                data-lang-en="Source Code Audited"
+                data-lang-sw="Msimbo Chanzo Umekaguliwa"
+                data-lang-sw-alt="Msimbo Umethibitishwa"
+              >
+                Source Code Audited
+              </h4>
+              <p
+                class="text-xs text-gray-500 mt-1"
+                data-lang-en="Third-party verification of QSP 7.0 protocols."
+                data-lang-sw="Uthibitishaji wa watu wengine wa itifaki za QSP 7.0."
+                data-lang-sw-alt="Uthibitisho wa nje wa kanuni za QSP 7.0."
+              >
+                Third-party verification of QSP 7.0 protocols.
+              </p>
+            </div>
+            <div class="p-6 rounded-xl bg-primary-color border border-gray-700">
+              <i
+                data-lucide="fingerprint"
+                class="w-8 h-8 text-yellow-400 mb-3 mx-auto"
+              ></i>
+              <h4
+                class="font-semibold"
+                data-lang-en="Biometric Authentication"
+                data-lang-sw="Uthibitishaji wa Kibayometriki"
+                data-lang-sw-alt="Uthibitisho kwa Alama za Vidole"
+              >
+                Biometric Authentication
+              </h4>
+              <p
+                class="text-xs text-gray-500 mt-1"
+                data-lang-en="Secure access via face or fingerprint scanning on mobile."
+                data-lang-sw="Ufikiaji salama kupitia utambuzi wa uso au alama ya vidole kwenye simu."
+                data-lang-sw-alt="Ingia salama kwa uso au alama ya kidole kwenye simu."
+              >
+                Secure access via face or fingerprint scanning on mobile.
+              </p>
+            </div>
+            <div class="p-6 rounded-xl bg-primary-color border border-gray-700">
+              <i
+                data-lucide="trending-up"
+                class="w-8 h-8 text-red-400 mb-3 mx-auto"
+              ></i>
+              <h4
+                class="font-semibold"
+                data-lang-en="Zero-Loss Guarantee"
+                data-lang-sw="Dhamana ya Kutopoteza"
+                data-lang-sw-alt="Hakikisho la Usalama wa Fedha"
+              >
+                Zero-Loss Guarantee
+              </h4>
+              <p
+                class="text-xs text-gray-500 mt-1"
+                data-lang-en="100% protection against fraudulent QSP-protected transactions."
+                data-lang-sw="Ulinzi wa 100% dhidi ya miamala ya ulaghai iliyolindwa na QSP."
+                data-lang-sw-alt="Ulinzi kamili dhidi ya wizi kwenye miamala ya QSP."
+              >
+                100% protection against fraudulent QSP-protected transactions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Call to Action (CTA) -->
+      <section id="cta" class="py-20 lg:py-24">
+        <div class="container mx-auto px-6 text-center">
+          <div
+            class="bg-secondary-color p-10 sm:p-16 rounded-3xl shadow-2xl border-4 border-accent-color/50"
+          >
+            <h2
+              class="text-3xl sm:text-5xl font-extrabold mb-4"
+              data-lang-en="Ready to Upgrade Your Financial Life?"
+              data-lang-sw="Uko Tayari Kuboresha Maisha Yako ya Kifedha?"
+              data-lang-sw-alt="Je, Uko Tayari kwa Hatua Mpya ya Kifedha?"
+            >
+              Ready to Upgrade Your Financial Life?
+            </h2>
+            <p
+              class="text-lg text-gray-400 mb-8 max-w-3xl mx-auto"
+              data-lang-en="Join the bank trusted nationwide for innovation, security, and speed. Sign up in minutes and start experiencing QSP 7.0 today."
+              data-lang-sw="Jiunge na benki inayoaminiwa kote nchini kwa ubunifu, usalama na kasi. Jisajili kwa dakika chache na anza kutumia QSP 7.0 leo."
+              data-lang-sw-alt="Jiunge na benki ya kitaifa ya ubunifu, usalama na kasi. Fungua akaunti kwa dakika na ufurahie QSP 7.0 sasa."
+            >
+              Join the bank trusted nationwide for innovation, security, and
+              speed. Sign up in minutes and start experiencing QSP 7.0 today.
+            </p>
+            <a
+              href="https://equityonline.equitygroupholdings.com/en/access/signup"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cta-button text-primary-color font-extrabold py-4 px-12 rounded-xl text-xl inline-block"
+            >
+              <span
+                data-lang-en="Get Started Now"
+                data-lang-sw="Anza Sasa"
+                data-lang-sw-alt="Jisajili Sasa Hivi"
+                >Get Started Now</span
+              >
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary-color border-t border-gray-800 mt-10 py-12">
+      <div class="container mx-auto px-6 text-sm text-gray-400">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-10">
+          <div>
+            <u><h5
+              class="font-bold text-gray-200 mb-4"
+              data-lang-en="Company"
+              data-lang-sw="Kampuni"
+              data-lang-sw-alt="Shirika"
+            >
+              Company
+            </h5>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="https://en.wikipedia.org/wiki/Bank_code"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-accent-color"
+                  data-lang-en="About Us"
+                  data-lang-sw="Kutuhusu"
+                  data-lang-sw-alt="Maelezo Yetu"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.standardbank.com/sbg/standard-bank-group/careers"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-accent-color"
+                  data-lang-en="Careers"
+                  data-lang-sw="Kazi"
+                  data-lang-sw-alt="Nafasi za Kazi"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://equitygroupholdings.com/ke/newsroom/press-release/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-accent-color"
+                  data-lang-en="News & Media"
+                  data-lang-sw="Habari na Vyombo vya Habari"
+                  data-lang-sw-alt="Matangazo na Habari"
+                  >News & Media</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5
+              class="font-bold text-gray-200 mb-4"
+              data-lang-en="QSP 7.0 Protocols"
+              data-lang-sw="Itifaki za QSP 7.0"
+              data-lang-sw-alt="Kanuni za QSP 7.0"
+            >
+              QSP 7.0 Protocols
+            </h5>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="https://equitygroupholdings.com/ke/pay-send-money/personal/payment-services/pay-with-equity/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-accent-color"
+                  data-lang-en="Real-Time Payments"
+                  data-lang-sw="Malipo ya Wakati Halisi"
+                  data-lang-sw-alt="Malipo ya Papo kwa Papo"
+                  >Real-Time Payments</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.onetrust.com/solutions/ai-governance/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-accent-color"
+                  data-lang-en="AI Risk Monitoring"
+                  data-lang-sw="Ufuatiliaji wa Hatari kwa AI"
+                  data-lang-sw-alt="Udhibiti wa Hatari na AI"
+                  >AI Risk Monitoring</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index2.html"
+                  class="hover:text-accent-color"
+                  data-lang-en="Dynamic Tokenization"
+                  data-lang-sw="Uwekaji Tokeni Dinamiki"
+                  data-lang-sw-alt="Tokeni za Kubadilika"
+                  >Dynamic Tokenization</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5
+              class="font-bold text-gray-200 mb-4"
+              data-lang-en="Legal"
+              data-lang-sw="Kisheria"
+              data-lang-sw-alt="Sheria"
+            >
+              Legal
+            </h5>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-accent-color"
+                  data-lang-en="Privacy Policy"
+                  data-lang-sw="Sera ya Faragha"
+                  data-lang-sw-alt="Masharti ya Faragha"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-accent-color"
+                  data-lang-en="Terms of Service"
+                  data-lang-sw="Sheria na Masharti"
+                  data-lang-sw-alt="Vigezo na Masharti"
+                  >Terms of Service</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://equitygroupholdings.com/ke/terms-and-conditions/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-accent-color"
+                  data-lang-en="Security Center"
+                  data-lang-sw="Kituo cha Usalama"
+                  data-lang-sw-alt="Eneo la Ulinzi"
+                  >Security Center</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-span-2 md:col-span-2">
+            <h5
+              class="font-bold text-gray-200 mb-4"
+              data-lang-en="Contact Information"
+              data-lang-sw="Taarifa za Mawasiliano"
+              data-lang-sw-alt="Anwani Zetu"
+            >Contact information
+            </h5>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="https://equitygroupholdings.com/ke/locate-us/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-accent-color"
+                  data-lang-en="Areas Located"
+                  data-lang-sw="Maeneo Tunayopatikana"
+                  data-lang-sw-alt="Ofisi Zetu"
+                  >Areas Located</a
+                >
+              </li>
+              <li>
+                <p
+                  data-lang-en="Headquarters: 123 Secure Lane, Financial District, Capital City, Nation"
+                  data-lang-sw="Makao Makuu: 123 Secure Lane, Wilaya ya Kifedha, Jiji Kuu, Taifa"
+                  data-lang-sw-alt="Ofisi Kuu: 123 Njia Salama, Eneo la Fedha, Mji Mkuu, Taifa"
+                >
+                  Headquarters: 123 Secure Lane, Financial District, Capital
+                  City, Nation
+                </p>
+              </li>
+              <li>
+                <p>
+                  Support:
+                  <a
+                    href="mailto:support@quantumsecure.com"
+                    class="text-accent-color"
+                    >support@quantumsecure.com</a
+                  >
+                </p>
+              </li>
+              <li>
+                <p
+                  data-lang-en="Phone: +1 (800) 555-QSEC"
+                  data-lang-sw="Simu: +1 (800) 555-QSEC"
+                  data-lang-sw-alt="Nambari ya Simu: +1 (800) 555-QSEC"
+                >
+                  Phone: +1 (800) 555-QSEC
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer">
+          <p>
+            &copy; 2025 QuantumSecure Bank.
+            <span
+              data-lang-en="All rights reserved."
+              data-lang-sw="Haki zote zimehifadhiwa."
+              data-lang-sw-alt="Haki miliki ni yetu."
+              >All rights reserved.</span
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+
+      // --- Enhanced Language Switcher ---
+
+      // 1. Get references to all the HTML elements we need to work with
+      const langSwitcherButton = document.getElementById('lang-switcher');
+      const translatableElements = document.querySelectorAll('[data-lang-en]');
+
+      // 2. Create a variable to remember the current language state.
+      //    0 = English
+      //    1 = Swahili (first version)
+      //    2 = Swahili (alternative version)
+      let langState = 0;
+
+      function switchLanguage() {
+        // 3. Cycle the state: 0 -> 1 -> 2 -> 0 -> 1 ...
+        langState = (langState + 1) % 3;
+
+        let targetLangAttr;
+        let newButtonText;
+        let htmlLang;
+
+        // 4. Decide which language to show based on the current state
+        if (langState === 0) {
+          targetLangAttr = 'data-lang-en';
+          newButtonText = 'EN / SW 1';
+          htmlLang = 'en';
+        } else if (langState === 1) {
+          targetLangAttr = 'data-lang-sw';
+          newButtonText = 'SW 1 / SW 2';
+          htmlLang = 'sw';
+        } else {
+          // langState is 2
+          targetLangAttr = 'data-lang-sw-alt';
+          newButtonText = 'SW 2 / EN';
+          htmlLang = 'sw';
+        }
+
+        // 5. Loop through every single element that needs translation
+        translatableElements.forEach((element) => {
+          // Get the translation text from the correct attribute (e.g., 'data-lang-sw-alt')
+          const newText = element.getAttribute(targetLangAttr);
+
+          // If a translation exists, update the visible text.
+          // If not (as a fallback), just use the default English text.
+          if (newText) {
+            element.textContent = newText;
+          } else {
+            element.textContent = element.getAttribute('data-lang-en');
+          }
+        });
+
+        // 6. Update the button's own text to show the next option
+        langSwitcherButton.textContent = newButtonText;
+
+        // 7. Update the main <html> tag's language for accessibility and SEO
+        document.documentElement.lang = htmlLang;
+
+        // 8. Update the title in the browser tab
+        const titleElement = document.querySelector('title');
+        const newTitle = titleElement.getAttribute(targetLangAttr);
+        if (newTitle) {
+          document.title = newTitle;
+        } else {
+          document.title = titleElement.getAttribute('data-lang-en');
+        }
+      }
+    </script>
+  </body>
+</html>
+
+
+
+
+
+
+
